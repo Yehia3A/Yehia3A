@@ -197,7 +197,7 @@ Relevant Coursework: Machine learning · Deep Learning · Database Systems Desig
 
 ## 🌍 Languages
 
-🇬🇧 English — Fluent &nbsp;&nbsp;|&nbsp;&nbsp; 🇸🇦 Arabic — Native &nbsp;&nbsp;|&nbsp;&nbsp; 🇷🇺 Russian — Beginner   
+🇬🇧 English — Fluent &nbsp;&nbsp;|&nbsp;&nbsp; 🇸🇦 Arabic — Native &nbsp;&nbsp;|&nbsp;&nbsp; 🇷🇺 Russian — A2   
 
 ---
 
